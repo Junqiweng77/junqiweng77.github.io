@@ -1,0 +1,21 @@
+{
+  "name": "翁俊旗 · 个人主页",
+  "short_name": "翁俊旗",
+  "description": "固定床反应器、催化剂结构设计与CFD建模的研究主页。",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#0f766e",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "categories": ["education", "research", "science"]
+}
